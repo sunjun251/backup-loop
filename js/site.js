@@ -36,6 +36,12 @@
     }
     q.addEventListener('input', apply);
     prov.addEventListener('change', apply);
+    var form = document.getElementById('park-form');
+    if (form) form.addEventListener('submit', function (e) {
+      e.preventDefault(); apply(); q.blur();
+      var grid = document.querySelector('.park-grid');
+      if (grid) grid.scrollIntoView({behavior: 'smooth', block: 'start'});
+    });
     apply();
   });
 })();

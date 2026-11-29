@@ -96,7 +96,7 @@
       <p class="kicker">42 park guides</p>
       <h2>Find the park you meant to book</h2>
       <p>Search by park, town or campground name, or filter by province or territory. Each guide lists what Parks Canada says about in-park camping, then legal backups nearby, with links to the official pages.</p>
-      <form class="filter-bar" role="search" onsubmit="return false">
+      <form class="filter-bar" role="search" id="park-form">
         <div>
           <label for="park-search">Search parks</label>
           <input id="park-search" type="search" placeholder="Try “Tofino”, “Cabot Trail” or “Yoho”" autocomplete="off">
@@ -104,6 +104,9 @@
         <div>
           <label for="park-province">Province or territory</label>
           <select id="park-province"><option value="">All of Canada</option><option value="BC">British Columbia</option><option value="AB">Alberta</option><option value="SK">Saskatchewan</option><option value="MB">Manitoba</option><option value="ON">Ontario</option><option value="QC">Quebec</option><option value="NB">New Brunswick</option><option value="NS">Nova Scotia</option><option value="PE">Prince Edward Island</option><option value="NL">Newfoundland and Labrador</option><option value="YT">Yukon</option><option value="NT">Northwest Territories</option><option value="NU">Nunavut</option></select>
+        </div>
+        <div class="search-btn-wrap">
+          <button type="submit" class="btn search-btn" id="park-search-btn">Search</button>
         </div>
       </form>
       <ul class="province-jump" aria-label="Jump to a province"><li><a href="index.html?prov=BC#parks">British Columbia</a></li><li><a href="index.html?prov=AB#parks">Alberta</a></li><li><a href="index.html?prov=SK#parks">Saskatchewan</a></li><li><a href="index.html?prov=MB#parks">Manitoba</a></li><li><a href="index.html?prov=ON#parks">Ontario</a></li><li><a href="index.html?prov=QC#parks">Quebec</a></li><li><a href="index.html?prov=NB#parks">New Brunswick</a></li><li><a href="index.html?prov=NS#parks">Nova Scotia</a></li><li><a href="index.html?prov=PE#parks">Prince Edward Island</a></li><li><a href="index.html?prov=NL#parks">Newfoundland and Labrador</a></li><li><a href="index.html?prov=YT#parks">Yukon</a></li><li><a href="index.html?prov=NT#parks">Northwest Territories</a></li><li><a href="index.html?prov=NU#parks">Nunavut</a></li></ul>

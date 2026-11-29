@@ -531,7 +531,7 @@ tr:nth-child(even) td { background: rgba(247, 243, 232, 0.6); }
 /* Directory */
 .filter-bar {
   display: grid;
-  grid-template-columns: 1fr 240px;
+  grid-template-columns: 1fr 240px auto;
   gap: 0.8rem;
   background: var(--paper);
   border: 1px solid var(--stone);
@@ -566,5 +566,7 @@ tr:nth-child(even) td { background: rgba(247, 243, 232, 0.6); }
 .fact { background: var(--paper); border: 1px solid var(--stone); border-radius: 14px; padding: 0.8rem 1rem; }
 .fact strong { display: block; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pine); }
 .check-official { font-style: italic; color: var(--muted); }
+.search-btn-wrap { display: flex; align-items: flex-end; }
+.search-btn { width: 100%; font-size: 1.05rem; padding: 0.75rem 1.4rem; cursor: pointer; border: 0; }
 @media (max-width: 640px) { .filter-bar { grid-template-columns: 1fr; } }
 @media (max-width: 800px) { .hero-art { display: none; } }
