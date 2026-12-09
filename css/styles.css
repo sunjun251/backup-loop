@@ -592,3 +592,6 @@ tr:nth-child(even) td { background: rgba(247, 243, 232, 0.6); }
 .town-facts ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
 .stay-cta { margin: 1.4rem 0; }
 .stay-cta .btn { font-size: 1.05rem; padding: 0.8rem 1.4rem; }
+.faq { margin: 2rem 0 0; padding: 0.4rem 1.2rem 0.6rem; border-left: 4px solid var(--pine); }
+.faq h2 { margin-top: 0.8rem; }
+.faq h3 { margin: 1.1rem 0 0.3rem; font-size: 1.1rem; }
