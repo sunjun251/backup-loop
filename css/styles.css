@@ -570,3 +570,25 @@ tr:nth-child(even) td { background: rgba(247, 243, 232, 0.6); }
 .search-btn { display: flex; width: 100%; margin-top: 0.6rem; font-size: 1.05rem; padding: 0.75rem 1.4rem; cursor: pointer; border: 0; }
 @media (max-width: 640px) { .filter-bar { grid-template-columns: 1fr; } }
 @media (max-width: 800px) { .hero-art { display: none; } }
+
+/* Articles and stays sections */
+.badge[hidden] { display: none; }
+.blog-index-grid { display: grid; gap: 1rem; margin-top: 1.2rem; }
+.blog-index-grid .card h2 { font-size: 1.45rem; margin: 0.35rem 0 0.45rem; }
+.blog-index-grid .card h2 a { color: var(--forest); text-decoration: none; }
+.blog-index-grid .card h2 a:hover { text-decoration: underline; }
+.post-nav { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; margin: 1.6rem 0 0; padding-top: 1rem; border-top: 1px solid var(--stone); font-weight: 700; }
+.prose ol, .prose ul { margin: 0 0 1rem; padding-left: 1.2rem; color: var(--ink-soft); }
+.prose li { margin: 0.35rem 0; }
+.ad-mark { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #1b4f8a; margin-left: 0.15rem; vertical-align: super; }
+.stays-nearby { margin-top: 2.4rem; }
+.stays-nearby h2 { margin-top: 0.2rem; }
+.stays-grid .card h3 a { color: var(--forest); text-decoration: none; }
+.stays-grid .card h3 a:hover { text-decoration: underline; }
+.stays-grid .btn-row { flex-direction: column; align-items: stretch; }
+.stays-grid .btn { text-align: center; justify-content: center; }
+.town-facts { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); margin: 1rem 0 0.4rem; }
+.town-facts .card h3 { margin-top: 0; }
+.town-facts ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+.stay-cta { margin: 1.4rem 0; }
+.stay-cta .btn { font-size: 1.05rem; padding: 0.8rem 1.4rem; }

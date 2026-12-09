@@ -10,6 +10,18 @@
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
     }
+    /* Booking.com stays buttons: apply js/stays-config.js (affiliate ID or per-town links), if set. */
+    var cfg = window.BL_STAYS || {};
+    Array.prototype.slice.call(document.querySelectorAll('a[data-stay]')).forEach(function (a) {
+      var key = a.getAttribute('data-stay');
+      var url = cfg.links && cfg.links[key];
+      if (!url && cfg.affiliateId) url = a.href + (a.href.indexOf('?') > -1 ? '&' : '?') + 'aid=' + encodeURIComponent(cfg.affiliateId);
+      if (url) {
+        a.href = url;
+        a.setAttribute('rel', 'sponsored nofollow noopener');
+        var b = a.querySelector('[data-ad-badge]'); if (b) b.hidden = false;
+      }
+    });
     var q = document.getElementById('park-search');
     var prov = document.getElementById('park-province');
     var cards = Array.prototype.slice.call(document.querySelectorAll('[data-park]'));
